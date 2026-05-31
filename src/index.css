@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-[#F5F5F5] font-sans antialiased selection:bg-white/20 selection:text-[#F5F5F5] overflow-x-hidden;
+  }
+
+  /* Custom noir high-fashion scrollbar */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050505;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(245, 245, 245, 0.15);
+    border-radius: 2px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(245, 245, 245, 0.35);
+  }
+}
+
+/* Subtle Cinematic Atmospheric Gradients & Lens Flare */
+.noir-atmospheric-blur {
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Cinematic Video Overlay scanlines */
+.scanlines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    rgba(255, 255, 255, 0) 50%, 
+    rgba(0, 0, 0, 0.3) 50%
+  );
+  background-size: 100% 4px;
+}
+
+/* Text stroke outline utility */
+.text-stroke-white {
+  -webkit-text-stroke: 1px #F5F5F5;
+  color: transparent;
+}
+
+.text-stroke-white-thin {
+  -webkit-text-stroke: 0.5px rgba(245, 245, 245, 0.85);
+  color: transparent;
+}
+
+/* High-contrast noir glowing/shadows */
+.box-glow-noir {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.8), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.box-glow-noir-active {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+
+/* 4 points decorative layout borders from layout template */
+.camera-bracket-tl {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Cinematic studio grid repeating dot matrix background */
+.bg-dots {
+  background-image: radial-gradient(rgba(245, 245, 245, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Aesthetic Noir corners replacement */
+.cyber-corners {
+  position: relative;
+}
+.cyber-corners::before,
+.cyber-corners::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-color: rgba(255, 255, 255, 0.25);
+  border-style: solid;
+  pointer-events: none;
+}
+.cyber-corners::before {
+  top: -1px;
+  left: -1px;
+  border-width: 1px 0 0 1px;
+}
+.cyber-corners::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 1px 1px 0;
+}

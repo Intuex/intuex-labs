@@ -1,0 +1,6 @@
+{
+  "name": "NX-9 Cybernetic Dashboard",
+  "description": "An interactive, highly polished sci-fi HUD and hero section for Intuex Lab, featuring live system analytics, circular scanners, and dynamic network telemetry on a stellar canvas backdrop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
